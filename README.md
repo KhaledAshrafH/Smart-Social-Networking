@@ -1,3 +1,5 @@
+<img src="assets/Smart-Social-Networking-cover-modified.png" alt="Smart Social Networking cover" width="100%" />
+
 # Social Networking
 
 Social Networking is a smart social networking system that aims to compete with Facebook. It allows users to create profiles, add friends, search for other users, and get recommendations for new friends.
@@ -46,6 +48,15 @@ Once you are logged in, you will see a menu with the following options:
 
 You can type `exit` at any time to quit the program.
 
-## License
+## 📄 License
 
-This project is licensed under [MIT License].
+Distributed under the **MIT License**. See [`LICENSE.md`](LICENSE.md) for details.
+
+---
+
+<div align="center">
+  <sub>Built by <a href="https://github.com/KhaledAshrafH">Khaled Ashraf</a> &nbsp;·&nbsp; <a href="https://khaledashraf.vercel.app/en">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/5aleda4rf">LinkedIn</a></sub>
+  <br />
+  <sub>If you find this project useful, consider giving it a ⭐</sub>
+</div>
+
